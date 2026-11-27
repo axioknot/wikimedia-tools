@@ -1,0 +1,9 @@
+{
+  "project": "ja.wikipedia.org",
+  "themes": [
+    {"theme": "技術・AI", "articles": ["人工知能", "機械学習", "大規模言語モデル", "生成的人工知能", "ChatGPT", "Python", "プログラミング言語"]},
+    {"theme": "ゲーム", "articles": ["コンピュータゲーム", "Steam", "Minecraft"]},
+    {"theme": "仕事・転職", "articles": ["転職", "副業", "テレワーク", "フリーランス", "個人事業主"]},
+    {"theme": "お金・制度", "articles": ["ふるさと納税", "NISA", "確定申告", "補助金", "起業"]}
+  ]
+}

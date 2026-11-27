@@ -1,0 +1,7 @@
+__pycache__/
+pageviews_*.json
+runs.jsonl
+wikimedia_theme_daily.csv
+wikimedia_article_growth.csv
+wikimedia_report.html
+wikimedia_notify.txt
